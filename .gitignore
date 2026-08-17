@@ -1,0 +1,6 @@
+.env
+wa-session/
+node_modules/
+logs/
+data/
+*.log
